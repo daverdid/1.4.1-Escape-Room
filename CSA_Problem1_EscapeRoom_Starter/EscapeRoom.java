@@ -67,8 +67,12 @@ public class EscapeRoom
     {
       /* TODO: get all the commands working */
 	  /* Your code here */
-    
-      
+    	System.out.println("Replay the game?");
+    	String replay = in.nextLine();
+		if replay.equals("yes");
+			continue
+		else;
+			play = false;
     }
 
   
