@@ -2,7 +2,7 @@
 
 Isaac:
 - Code running score | Completed
-- Player movement | In progress
+- Player movement | Completed
 - Comments
 - Video recording pt 1
 - Help message | Completed
