@@ -68,6 +68,13 @@ public class EscapeRoom
       /* TODO: get all the commands working */
 	  /* Your code here */
       String input = in.nextLine().trim().toLowerCase();
+      if (input.("pickup") || input.equals("p")) {
+        game.springTrap(0,1);
+        game.springTrap(1,0);
+        game.springTrap(-1,0);
+        game.springTrap(0,-1);
+      }
+
       if (input.equals("right") || input.equals("r")) {
         score += game.movePlayer(m, 0);
       }
@@ -86,13 +93,15 @@ public class EscapeRoom
 
     System.out.println("score=" + score);
     System.out.println("steps=" + game.getSteps());
-
+  /*
 	System.out.println("Replay the game?");
     String replay = in.nextLine();
-	if replay.equals("yes");
-		continue
-	else;
-		play = false;
+	if replay.equals("yes") {
+  	continue
+  } else {
+  	play = false;
+  }
+  */
   }
 }
 
