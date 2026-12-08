@@ -67,7 +67,7 @@ public class EscapeRoom
     {
       /* TODO: get all the commands working */
 	  /* Your code here */
-      if (input.("pickup") || input.equals("p")) {
+      if (input.equals("pickup") || input.equals("p")) {
         score += game.pickupPrize();
         /*
         game.springTrap(0,1);
