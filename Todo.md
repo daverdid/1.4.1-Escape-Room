@@ -3,7 +3,6 @@
 Isaac:
 - Code running score | In progress
 - Player movement | In progress
-- Replayability
 - Comments
 - Video recording pt 1
 - Help message
@@ -15,3 +14,4 @@ David
 - Point deductions
 - Debug/testing
 - Video recording pt 2
+- Replayability | Completed
