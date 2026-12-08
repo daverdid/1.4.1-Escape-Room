@@ -67,6 +67,15 @@ public class EscapeRoom
     {
       /* TODO: get all the commands working */
 	  /* Your code here */
+      if (input.("pickup") || input.equals("p")) {
+        score += game.pickupPrize();
+        /*
+        game.springTrap(0,1);
+        game.springTrap(1,0);
+        game.springTrap(-1,0);
+        game.springTrap(0,-1);
+        */
+      }
       String input = in.nextLine().trim().toLowerCase();
       if (input.equals("right") || input.equals("r")) {
         score += game.movePlayer(m, 0);
