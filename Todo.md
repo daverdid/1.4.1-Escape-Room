@@ -1,17 +1,17 @@
 # Todo
 
 Isaac:
-- Code running score | Completed
-- Player movement | Completed
+- Code running score | In Progress | Completed
+- Player movement | In Progress | Completed
 - Comments
 - Video recording pt 1
-- Help message | Completed
+- Help message | In Progress | Completed
 
 David 
 - Quit game function | In progress
 - Trap functions | In progress
 - Prize handling
-- Point deductions
+- Point deductions | In Progress | Completed
 - Debug/testing
 - Video recording pt 2
-- Replayability | Completed
+- Replayability | In Progress | Completed
