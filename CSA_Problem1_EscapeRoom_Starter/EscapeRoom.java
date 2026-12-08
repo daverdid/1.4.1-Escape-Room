@@ -87,6 +87,9 @@ public class EscapeRoom
       if (input.equals("down") || input.equals("d")) {
         score += game.movePlayer(0, m);
       }
+		if (input.equals("help") || input.equals("?")) {
+        System.out.println("Valid commands: right, r, left, l, up, u, down, d, jump, jr, jump left, jl, jump up, ju, jump down, jd, pickup, p, quit, q, replay, help");
+      }
     }
 
     score += game.endGame();
