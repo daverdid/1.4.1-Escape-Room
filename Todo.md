@@ -1,11 +1,11 @@
 # Todo
 
 Isaac:
-- Code running score | In progress
+- Code running score | Completed
 - Player movement | In progress
 - Comments
 - Video recording pt 1
-- Help message
+- Help message | Completed
 
 David 
 - Quit game function | In progress
