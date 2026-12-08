@@ -2,7 +2,7 @@
 
 Isaac:
 - Code running score | In progress
-- Player movement
+- Player movement | In progress
 - Replayability
 - Comments
 - Video recording pt 1
@@ -10,7 +10,7 @@ Isaac:
 
 David 
 - Quit game function | In progress
-- Trap functions
+- Trap functions | In progress
 - Prize handling
 - Point deductions
 - Debug/testing
