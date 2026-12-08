@@ -86,6 +86,13 @@ public class EscapeRoom
 
     System.out.println("score=" + score);
     System.out.println("steps=" + game.getSteps());
+
+	System.out.println("Replay the game?");
+    String replay = in.nextLine();
+	if replay.equals("yes");
+		continue
+	else;
+		play = false;
   }
 }
 
