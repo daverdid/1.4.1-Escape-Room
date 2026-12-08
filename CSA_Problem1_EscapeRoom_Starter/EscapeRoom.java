@@ -67,15 +67,20 @@ public class EscapeRoom
     {
       /* TODO: get all the commands working */
 	  /* Your code here */
-    	System.out.println("Replay the game?");
-    	String replay = in.nextLine();
-		if replay.equals("yes");
-			continue
-		else;
-			play = false;
+      String input = in.nextLine().trim().toLowerCase();
+      if (input.equals("right") || input.equals("r")) {
+        score += game.movePlayer(m, 0);
+      }
+      if (input.equals("left") || input.equals("l")) {
+        score += game.movePlayer(-m, 0);
+      }
+      if (input.equals("up") || input.equals("u")) {
+        score += game.movePlayer(0, -m);
+      }
+      if (input.equals("down") || input.equals("d")) {
+        score += game.movePlayer(0, m);
+      }
     }
-
-  
 
     score += game.endGame();
 
@@ -84,4 +89,3 @@ public class EscapeRoom
   }
 }
 
-        
