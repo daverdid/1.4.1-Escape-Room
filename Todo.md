@@ -4,6 +4,7 @@ Isaac:
 - Code running score -> In Progress -> Completed
 - Player movement -> In Progress -> Completed
 - Comments
+- Fix movement + trap debug -> In Progres
 - Video recording pt 1
 - Help message -> In Progress -> Completed
 
