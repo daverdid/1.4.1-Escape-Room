@@ -67,6 +67,7 @@ public class EscapeRoom
     {
       /* TODO: get all the commands working */
 	  /* Your code here */
+		  String input = in.nextLine().trim().toLowerCase();
       if (input.equals("pickup") || input.equals("p")) {
         score += game.pickupPrize();
         /*
@@ -75,8 +76,7 @@ public class EscapeRoom
         game.springTrap(-1,0);
         game.springTrap(0,-1);
         */
-      }
-      String input = in.nextLine().trim().toLowerCase();
+	  }
       if (input.equals("right") || input.equals("r")) {
         score += game.movePlayer(m, 0);
       }
@@ -105,6 +105,12 @@ public class EscapeRoom
 
       if (input.equals("help") || input.equals("?")) {
         System.out.println("Valid commands: right, r, left, l, up, u, down, d, jump, jr, jumpleft, jl, jumpup, ju, jumpdown, jd, pickup, p, quit, q, replay, help");
+      }
+      if (input.equals("quit") || input.equals("q")) {
+        score += game.endGame();
+      }
+      if (input.equals("replay")) {
+        score += game.replay();
       }
     }
 
