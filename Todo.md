@@ -8,7 +8,7 @@ Isaac:
 - Help message -> In Progress -> Completed
 
 David 
-- Quit game function -> In progress
+- Quit game function -> In progress -> Completed
 - Trap functions -> In progress
 - Prize handling -> In progress -> Completed
 - Point deductions -> In Progress -> Completed
