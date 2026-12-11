@@ -7,6 +7,7 @@ Isaac:
 - Fix movement + trap debug -> In Progres
 - Video recording pt 1
 - Help message -> In Progress -> Completed
+- Invalid input handling -> In Progress
 
 David 
 - Quit game function -> In progress -> Completed
