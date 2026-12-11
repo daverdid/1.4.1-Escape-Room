@@ -7,13 +7,14 @@ Isaac:
 - Fix movement + trap debug -> In Progres
 - Video recording pt 1
 - Help message -> In Progress -> Completed
-- Invalid input handling -> In Progress
+- Invalid input handling -> In Progress -> Completed
 
 David 
 - Quit game function -> In progress -> Completed
 - Trap functions -> In progress
 - Prize handling -> In progress -> Completed
 - Point deductions -> In Progress -> Completed
+- Point displaying -> In Progress 
 - Debug/testing
 - Video recording pt 2
 - Replayability -> In Progress -> Completed
