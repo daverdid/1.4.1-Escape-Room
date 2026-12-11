@@ -142,11 +142,11 @@ public class EscapeRoom
       }
       if (input.equals("replay")) {
         score += game.replay();
+		System.out.println("score=" + score);
+		System.out.println("steps=" + game.getSteps());
       }
       boolean isTrap = game.isTrap(px, py);
     }
-
-    score += game.endGame();
 
     System.out.println("score=" + score);
     System.out.println("steps=" + game.getSteps());
