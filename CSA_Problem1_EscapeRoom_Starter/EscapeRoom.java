@@ -46,7 +46,7 @@ public class EscapeRoom
     System.out.println("pick up all the prizes.\n");
     
     GameGUI game = new GameGUI();
-    game.createBoard();
+    game.createBoard();    
 
     // size of move
     int m = 60; 
@@ -70,18 +70,12 @@ public class EscapeRoom
 	  /* Your code here */
       System.out.println(px);
       System.out.println(py);
-      boolean isTrap = game.isTrap(px, py);
-		  String input = in.nextLine().trim().toLowerCase();      
+		  String input = UserInput.getValidInput(validCommands);  
+
 
       if (input.equals("pickup") || input.equals("p")) {
         score += game.pickupPrize();
-        /*
-        game.springTrap(0,1);
-        game.springTrap(1,0);
-        game.springTrap(-1,0);
-        game.springTrap(0,-1);
-        */
-	  }
+      }
       if (input.equals("right") || input.equals("r")) {
         score += game.movePlayer(m, 0);
         if (score == oldscore) {
@@ -149,7 +143,7 @@ public class EscapeRoom
       if (input.equals("replay")) {
         score += game.replay();
       }
-
+      boolean isTrap = game.isTrap(px, py);
     }
 
     score += game.endGame();
