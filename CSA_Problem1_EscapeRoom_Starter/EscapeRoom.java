@@ -55,97 +55,97 @@ public class EscapeRoom
     int py = 0; 
     
     int score = 0;
-    int oldscore = 0;
 
     Scanner in = new Scanner(System.in);
     String[] validCommands = { "right", "left", "up", "down", "r", "l", "u", "d",
     "jump", "jr", "jumpleft", "jl", "jumpup", "ju", "jumpdown", "jd",
-    "pickup", "p", "quit", "q", "replay", "help", "?"};
+    "pickup", "p", "spring", "s", "quit", "q", "replay", "help", "?"};
   
     // set up game
     boolean play = true;
     while (play)
     {
-      /* TODO: get all the commands working */
-	  /* Your code here */
-      System.out.println(px);
-      System.out.println(py);
-		  String input = UserInput.getValidInput(validCommands);  
-
-
+      boolean trapCheck = game.isTrap(m, 0);
+      boolean trapCheck2 = game.isTrap(0, m);
+      boolean trapCheck3 = game.isTrap(-m, 0);
+      boolean trapCheck4 = game.isTrap(0, -m);
+      String input = UserInput.getValidInput(validCommands);
       if (input.equals("pickup") || input.equals("p")) {
         score += game.pickupPrize();
       }
-      if (input.equals("right") || input.equals("r")) {
-        score += game.movePlayer(m, 0);
-        if (score == oldscore) {
+      else if (input.equals("right") || input.equals("r")) {
+        int change = game.movePlayer(m, 0);
+        score += change;
+        if (change == 0) {
           px += m;
         }
-        oldscore = score;
       }
-      if (input.equals("left") || input.equals("l")) {
-        score += game.movePlayer(-m, 0);
-        if (score == oldscore) {
+      else if (input.equals("left") || input.equals("l")) {
+        int change = game.movePlayer(-m, 0);
+        score += change;
+        if (change == 0) {
           px -= m;
         }
-        oldscore = score;
       }
-      if (input.equals("up") || input.equals("u")) {
-        score += game.movePlayer(0, -m);
-        if (score == oldscore) {
+      else if (input.equals("up") || input.equals("u")) {
+        int change = game.movePlayer(0, -m);
+        score += change;
+        if (change == 0) {
           py -= m;
         }
-        oldscore = score;
       }
-      if (input.equals("down") || input.equals("d")) {
-        score += game.movePlayer(0, m);
-        if (score == oldscore) {
+      else if (input.equals("down") || input.equals("d")) {
+        int change = game.movePlayer(0, m);
+        score += change;
+        if (change == 0) {
           py += m;
         }
-        oldscore = score;
       }
-
-      if (input.equals("jump") || input.equals("jr")) {
-        score += game.movePlayer(2*m, 0);
-        if (score == oldscore) {
-          px += 2 * m;
+      else if (input.equals("jump") || input.equals("jr")) {
+        int change = game.movePlayer(2*m, 0);
+        score += change;
+        if (change == 0) {
+          px += 2*m;
         }
-        oldscore = score;
       }
-      if (input.equals("jumpleft") || input.equals("jl")) {
-        score += game.movePlayer(-2*m, 0);
-        if (score == oldscore) {
-          px -= 2 * m;
+      else if (input.equals("jumpleft") || input.equals("jl")) {
+        int change = game.movePlayer(-2*m, 0);
+        score += change;
+        if (change == 0) {
+          px -= 2*m;
         }
-        oldscore = score;
       }
-      if (input.equals("jumpup") || input.equals("ju")) {
-        score += game.movePlayer(0, -2*m);
-        if (score == oldscore) {
-          py -= 2 * m;
+      else if (input.equals("jumpup") || input.equals("ju")) {
+        int change = game.movePlayer(0, -2*m);
+        score += change;
+        if (change == 0) {
+          py -= 2*m;
         }
-        oldscore = score;
       }
-      if (input.equals("jumpdown") || input.equals("jd")) {
-        score += game.movePlayer(0, 2*m);
-        if (score == oldscore) {
-          py += 2 * m;
+      else if (input.equals("jumpdown") || input.equals("jd")) {
+        int change = game.movePlayer(0, 2*m);
+        score += change;
+        if (change == 0) {
+          py += 2*m;
         }
-        oldscore = score;
       }
-
-      if (input.equals("help") || input.equals("?")) {
-        System.out.println("Valid commands: right, r, left, l, up, u, down, d, jump, jr, jumpleft, jl, jumpup, ju, jumpdown, jd, pickup, p, quit, q, replay, help");
+      else if (input.equals("spring") || input.equals("s")) {
+        // Spring a trap at the player's current location.
+        score += game.springTrap(0,0);
       }
-      if (input.equals("quit") || input.equals("q")) {
+      else if (input.equals("help") || input.equals("?")) {
+        System.out.println("Valid commands: right, r, left, l, up, u, down, d, jump, jr, jumpleft, jl, jumpup, ju, jumpdown, jd, pickup, p, spring, s, quit, q, replay, help");
+      }
+      else if (input.equals("quit") || input.equals("q")) {
         score += game.endGame();
+        play = false;
       }
-      if (input.equals("replay")) {
+      else if (input.equals("replay")) {
         score += game.replay();
-		System.out.println("score=" + score);
-		System.out.println("steps=" + game.getSteps());
+        px = 0;
+        py = 0;
       }
-      boolean isTrap = game.isTrap(px, py);
+
     }
 
     System.out.println("score=" + score);
