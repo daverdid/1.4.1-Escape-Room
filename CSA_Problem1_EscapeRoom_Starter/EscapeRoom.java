@@ -65,10 +65,6 @@ public class EscapeRoom
     boolean play = true;
     while (play)
     {
-      boolean trapCheck = game.isTrap(m, 0);
-      boolean trapCheck2 = game.isTrap(0, m);
-      boolean trapCheck3 = game.isTrap(-m, 0);
-      boolean trapCheck4 = game.isTrap(0, -m);
       String input = UserInput.getValidInput(validCommands);
       if (input.equals("pickup") || input.equals("p")) {
         score += game.pickupPrize();
@@ -145,6 +141,10 @@ public class EscapeRoom
         px = 0;
         py = 0;
       }
+      boolean trapCheck = game.isTrap(m, 0);
+      boolean trapCheck2 = game.isTrap(0, m);
+      boolean trapCheck3 = game.isTrap(-m, 0);
+      boolean trapCheck4 = game.isTrap(0, -m);
 
     }
 
