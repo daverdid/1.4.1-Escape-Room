@@ -133,7 +133,6 @@ public class GameGUI extends JComponent
   {
       int newX = x + incrx;
       int newY = y + incry;
-      playerLoc.setLocation(x,y);
       
       // increment regardless of whether player really moves
       playerSteps++;
@@ -184,6 +183,7 @@ public class GameGUI extends JComponent
       // all is well, move player
       x += incrx;
       y += incry;
+      playerLoc.setLocation(x,y);
       repaint();   
       return 0;   
   }
