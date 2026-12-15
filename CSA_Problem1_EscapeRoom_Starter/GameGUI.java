@@ -1,17 +1,14 @@
 import java.awt.Color;
 import java.awt.Graphics;
 import java.awt.Graphics2D;
-import java.awt.Rectangle;
 import java.awt.Image;
 import java.awt.Point;
-
+import java.awt.Rectangle;
+import java.io.File;
+import java.util.Random;
+import javax.imageio.ImageIO;
 import javax.swing.JComponent;
 import javax.swing.JFrame;
-
-import java.io.File;
-import javax.imageio.ImageIO;
-
-import java.util.Random;
 
 /**
  * A Game board on which to place and move players.
@@ -136,6 +133,7 @@ public class GameGUI extends JComponent
   {
       int newX = x + incrx;
       int newY = y + incry;
+      playerLoc.setLocation(x,y);
       
       // increment regardless of whether player really moves
       playerSteps++;
@@ -208,7 +206,7 @@ public class GameGUI extends JComponent
 
     for (Rectangle r: traps)
     {
-      // DEBUG: System.out.println("trapx:" + r.getX() + " trapy:" + r.getY() + "\npx: " + px + " py:" + py);
+      //System.out.println("trapx:" + r.getX() + " trapy:" + r.getY() + "\npx: " + px + " py:" + py);
       // zero size traps have already been sprung, ignore
       if (r.getWidth() > 0)
       {
@@ -242,7 +240,7 @@ public class GameGUI extends JComponent
     // check all traps, some of which may be already sprung
     for (Rectangle r: traps)
     {
-      // DEBUG: System.out.println("trapx:" + r.getX() + " trapy:" + r.getY() + "\npx: " + px + " py:" + py);
+      System.out.println("trapx:" + r.getX() + " trapy:" + r.getY() + "\npx: " + px + " py:" + py);
       if (r.contains(px, py))
       {
         // zero size traps indicate it has been sprung, cannot spring again, so ignore
@@ -410,7 +408,6 @@ public class GameGUI extends JComponent
    
     // draw player, saving its location
     g.drawImage(player, x, y, 40,40, null);
-    playerLoc.setLocation(x,y);
   }
 
   /*------------------- private methods -------------------*/
