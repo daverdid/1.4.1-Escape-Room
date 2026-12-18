@@ -1,7 +1,6 @@
 # Todo
 
 Isaac:
-- Code running score -> In Progress -> Completed
 - Player movement -> In Progress -> Completed
 - Comments -> In Progress -> Completed
 - Fix movement + trap debug -> In Progress -> Completed
