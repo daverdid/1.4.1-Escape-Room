@@ -55,13 +55,13 @@ public class EscapeRoom
     boolean play = true;
     while (play)
     {
-      //call function in UserInput.java to get user input and cross reference with valid commands
+      //call function in UserInput.java to get user input and cross reference with valid commands - completed by Isaac
       String input = UserInput.getValidInput(validCommands);
-      //start of if else chain - check if player wants to pick up something and add result to score
+      //start of if else chain - check if player wants to pick up something and add result to score - completed by David
       if (input.equals("pickup") || input.equals("p")) {
         score += game.pickupPrize();
       }
-      //check if player inputted one of the valid inputs to move right using ||
+      //check if player inputted one of the valid inputs to move right using || - completed by Isaac
       else if (input.equals("right") || input.equals("r")) {
             //save returned value of movePlayer function, using m (distance moved) as argument
         int change = game.movePlayer(m, 0);
@@ -73,7 +73,7 @@ public class EscapeRoom
           px += m;
         }
       }
-      //check if player inputted one of the valid inputs to move left using ||
+      //check if player inputted one of the valid inputs to move left using || - completed by Isaac
       else if (input.equals("left") || input.equals("l")) {
             //save returned value of movePlayer function, using -m (distance moved) as argument
         int change = game.movePlayer(-m, 0);
@@ -85,7 +85,7 @@ public class EscapeRoom
             //add change in x coord to current x position
         }
       }
-      //check if player inputted one of the valid inputs to move up using ||
+      //check if player inputted one of the valid inputs to move up using || - completed by Isaac
       else if (input.equals("up") || input.equals("u")) {
             //save returned value of movePlayer function, using -m (distance moved) as argument
         int change = game.movePlayer(0, -m);
@@ -97,7 +97,7 @@ public class EscapeRoom
           py -= m;
         }
       }
-      //check if player inputted one of the valid inputs to move down using ||
+      //check if player inputted one of the valid inputs to move down using || - completed by Isaac
       else if (input.equals("down") || input.equals("d")) {
             //save returned value of movePlayer function, using m (distance moved) as argument
         int change = game.movePlayer(0, m);
@@ -109,7 +109,7 @@ public class EscapeRoom
           py += m;
         }
       }
-      //check if player inputted one of the valid inputs to jump right using ||
+      //check if player inputted one of the valid inputs to jump right using || - completed by Isaac
       else if (input.equals("jump") || input.equals("jr")) {
             //save returned value of movePlayer function, using 2*m (double distance moved) as argument
         int change = game.movePlayer(2*m, 0);
@@ -121,7 +121,7 @@ public class EscapeRoom
           px += 2*m;
         }
       }
-      //check if player inputted one of the valid inputs to jump left using ||
+      //check if player inputted one of the valid inputs to jump left using || - completed by Isaac
       else if (input.equals("jumpleft") || input.equals("jl")) {
             //save returned value of movePlayer function, using -2*m (double distance moved) as argument
         int change = game.movePlayer(-2*m, 0);
@@ -133,7 +133,7 @@ public class EscapeRoom
           px -= 2*m;
         }
       }
-      //check if player inputted one of the valid inputs to jump up using ||
+      //check if player inputted one of the valid inputs to jump up using || - completed by Isaac
       else if (input.equals("jumpup") || input.equals("ju")) {
             //save returned value of movePlayer function, using -2*m (double distance moved) as argument
         int change = game.movePlayer(0, -2*m);
@@ -145,7 +145,7 @@ public class EscapeRoom
           py -= 2*m;
         }
       }
-      //check if player inputted one of the valid inputs to jump down using ||
+      //check if player inputted one of the valid inputs to jump down using || - completed by Isaac
       else if (input.equals("jumpdown") || input.equals("jd")) {
             //save returned value of movePlayer function, using 2*m (double distance moved) as argument
         int change = game.movePlayer(0, 2*m);
@@ -157,22 +157,22 @@ public class EscapeRoom
           py += 2*m;
         }
       }
-      //check if player wants to spring a trap with the valid inputs using ||
+      //check if player wants to spring a trap with the valid inputs using || - completed by Isaac
       else if (input.equals("spring") || input.equals("s")) {
         // Spring a trap at the player's current location.
         score += game.springTrap(0,0);
       }
-      //check if player uses valid inputs using || to print out all valid commands
+      //check if player uses valid inputs using || to print out all valid commands - completed by Isaac
       else if (input.equals("help") || input.equals("?")) {
         System.out.println("Valid commands: right, r, left, l, up, u, down, d, jump, jr, jumpleft, jl, jumpup, ju, jumpdown, jd, pickup, p, spring, s, quit, q, replay, help");
       }
-      //check if player uses valid inputs using || to quit the game
+      //check if player uses valid inputs using || to quit the game - completed by David
       else if (input.equals("quit") || input.equals("q")) {
             //end game and stop the game play loop
         score += game.endGame();
         play = false;
       }
-      //check if player uses valid input replay to restart the game
+      //check if player uses valid input replay to restart the game - completed by David
       else if (input.equals("replay")) {
             //add replay score to total score
         score += game.replay();
@@ -180,7 +180,7 @@ public class EscapeRoom
         px = 0;
         py = 0;
       }
-      //check if there is a trap surrounding the player in all four directions every turn
+      //check if there is a trap surrounding the player in all four directions every turn - completed by David
       boolean trapCheck = game.isTrap(m, 0);
       boolean trapCheck2 = game.isTrap(0, m);
       boolean trapCheck3 = game.isTrap(-m, 0);
