@@ -3,7 +3,7 @@
 Isaac:
 - Code running score -> In Progress -> Completed
 - Player movement -> In Progress -> Completed
-- Comments
+- Comments -> In Progress -> Completed
 - Fix movement + trap debug -> In Progress -> Completed
 - Video recording pt 1
 - Help message -> In Progress -> Completed
@@ -15,6 +15,6 @@ David
 - Prize handling -> In progress -> Completed
 - Point deductions -> In Progress -> Completed
 - Point displaying -> In Progress 
-- Debug/testing
+- Debug/testing -> In Progress -> Completed
 - Video recording pt 2
 - Replayability -> In Progress -> Completed
