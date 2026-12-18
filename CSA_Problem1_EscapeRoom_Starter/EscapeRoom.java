@@ -1,7 +1,7 @@
 /*
 * Problem 1: Escape Room
-* Driver: Isaac A
-* Navigator: David K
+* Driver: Isaac A (swap between)
+* Navigator: David K (swap between)
 * V1.0
 * 10/10/2019
 * Copyright(c) 2019 PLTW to present. All rights reserved
