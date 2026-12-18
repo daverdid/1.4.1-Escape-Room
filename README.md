@@ -1,6 +1,6 @@
 # 1.4.1-Escape-Room
 PLTW Escape Room Team Assignment\
-By David Kim and Isaac Ang\
+By David Kim and Isaac Ang
 
 # What it is
 A small, fun, maze video game that challenges the user with traps and multiple inputs. Made to be replayed for the highest score possible.
