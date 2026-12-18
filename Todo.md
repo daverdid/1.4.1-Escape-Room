@@ -14,7 +14,7 @@ David
 - Trap functions -> In progress -> Completed
 - Prize handling -> In progress -> Completed
 - Point deductions -> In Progress -> Completed
-- Point displaying -> In Progress 
+- Point displaying -> In Progress -> Completed
 - Debug/testing -> In Progress -> Completed
 - Video recording pt 2
 - Replayability -> In Progress -> Completed
