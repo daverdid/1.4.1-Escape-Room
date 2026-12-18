@@ -17,5 +17,5 @@ Any incorrect inputs, falling off the map, running into walls, picking up nothin
 Here is a list of valid commands: right, left, up, down, r, l, u, d, jump, jr, jumpleft, jl, jumpup, ju, jumpdown, jd, pickup, p, spring, s, quit, q, replay, help, ?
 
 # Reflection
-We both really enjoyed working on this project together, as we got to put our minds together in order to debug and figure out the challenges PLTW gave us. Our strategy to divide up the work rather than pair program was much more efficient, to where we were able to complete multiple things simultaneously.
+We both really enjoyed working on this project together, as we got to put our minds together in order to debug and figure out the challenges PLTW gave us. Our strategy to divide up the work rather and pair program when necessary was much more efficient, so that we were able to complete multiple things simultaneously, while also receiving input from each other.
 However the committing with different versions proved to be a bit tedious. We ran into a few bugs that took a lot of our time to figure out, so we relied on a small portion of outside help from other teams to hint us in the right direction. Overall, it was a successful final project that reflects what PLTW is looking for.
