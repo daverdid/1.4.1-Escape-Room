@@ -240,7 +240,7 @@ public class GameGUI extends JComponent
     // check all traps, some of which may be already sprung
     for (Rectangle r: traps)
     {
-      System.out.println("trapx:" + r.getX() + " trapy:" + r.getY() + "\npx: " + px + " py:" + py);
+      //System.out.println("trapx:" + r.getX() + " trapy:" + r.getY() + "\npx: " + px + " py:" + py);
       if (r.contains(px, py))
       {
         // zero size traps indicate it has been sprung, cannot spring again, so ignore
