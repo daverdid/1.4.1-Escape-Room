@@ -20,7 +20,7 @@ Here is a list of valid commands: right, left, up, down, r, l, u, d, jump, jr, j
 We both really enjoyed working on this project together, as we got to put our minds together in order to debug and figure out the challenges PLTW gave us. Our strategy to divide up the work rather and pair program was very efficient, since we were receiving helpful input from each other every time we completed a task.
 We ran into a few bugs that took a lot of our time to figure out, so we relied on a small portion of outside help from other teams to hint us in the right direction. Overall, it was a successful final project that reflects what PLTW is looking for.
 
-# Code Output Screenshots
+# Code Output Example Screenshots
 <img width="588" height="150" alt="image" src="https://github.com/user-attachments/assets/f12e212b-533c-40eb-8e88-18f6c072022d" />
 <img width="502" height="352" alt="image" src="https://github.com/user-attachments/assets/1165b168-84e7-42be-a1e6-2dd64914980f" />
 <img width="265" height="87" alt="image" src="https://github.com/user-attachments/assets/70da5cce-d04a-4ca1-a089-35af123b533c" />
